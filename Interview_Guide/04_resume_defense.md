@@ -116,15 +116,15 @@ This is your **best ownership story (JD #5, #6)**. Use it for "end to end," "aut
 
 **The biggest risk on your resume.** It's about a direct competitor and contains large financial projections.
 
-**How to frame it**: "This was a product-strategy case competition / club project. The brief used Swiggy as the case. The product question (decision fatigue in food ordering) is category-wide, and I'd love to think about how it applies to Zomato."
+**How to frame it**: "This was Open Project 2026, run by the Society of Business with Doraemon Den. The brief asked us to reimagine our favourite mobile app with GenAI. I scored about 20 apps on originality, business impact, and judge appeal, and chose Swiggy. The product question (decision fatigue in food ordering) is category-wide, and I'd love to think about how it applies to Zomato." (Correction: the brief did NOT name Swiggy. The choice was ours. Source: `projects/swiggy_sense_context.md`.)
 
 | Attack | Answer skeleton |
 |---|---|
-| "Why Swiggy? Do you prefer them?" | "The case brief named them. The problem is category-level; my interest is in the problem." Light, no defensiveness. |
-| "How did you measure 30 seconds decision time?" | "[Prototype test with N users / simulated flow / assumption]." If it was a design target, say it was a target. |
+| "Why Swiggy? Do you prefer them?" | "The brief asked us to pick our favourite app, and I chose Swiggy after scoring about 20 apps. The problem is category-level; my interest is in the problem." Light, no defensiveness. |
+| "How did you measure 30 seconds decision time?" | "It isn't measured. The 8-minute baseline and the 30-second target are assumptions in the business model, and the prototype is a clickable demo, not a user test." Say it is a target, every time. |
 | "Walk me through the ₹746 cr → ₹2,385 cr." | Have the tree ready: adopting users × orders per user × AOV × take rate (or incremental orders × margin) per tier. Name the 3 most sensitive assumptions and show a range. |
 | "7.6x ROI on what cost, over what period?" | "Incremental [contribution / revenue] of [ ] vs cost of [LLM inference + build] of [ ] over [ ]." Know whether it's revenue or profit-based. |
-| "What are the 6 risks?" | List them (e.g., hallucinated recommendations, dietary/allergen safety, LLM cost per session, latency, privacy, restaurant fairness/concentration) with one mitigation each. |
+| "What are the 6 risks?" | The risk register has 10 risks (hallucination, privacy, security via prompt injection, wrong autonomous action, latency, trust, cost, scalability, bias and fairness, health safety), each with a mitigation. The deck shows the main ones. Say "ten in the register, five or six on the slide," and name the top ones. |
 | "Isn't Zomato already doing this?" | "Zomato has AI features in this space; I'd be curious how they're measured. My approach would be [one specific idea + metric + test]." Don't claim knowledge you don't have; check the Zomato app before the interview. |
 | "Recommenders already reduce choice. Why an agent?" | "Recommenders rank options; an agent can take a constraint ('high-protein, under ₹300, in 25 min') and converge in one turn. Whether that beats a good filter is an empirical question I'd A/B test on time-to-order and conversion." |
 

@@ -103,7 +103,7 @@ Take an open e-commerce dataset that **has timestamps** (a transaction log, not 
 
 ### Resume claims
 - Designed Swiggy Sense, a GenAI food agent to address decision fatigue that traditional recommenders cannot solve.
-- Built an 8-stage agent pipeline (perceive, plan, guardrail, act, learn), cutting user decision time down to 30 seconds.
+- Built an 8-stage agent pipeline (perceive, plan, guardrail, act, learn), cutting user decision time down to 30 seconds. **(Correction: the architecture doc lists nine stages: perceive, intent, retrieve, memory, plan, guardrail, present, act, learn. The 30 seconds is a target, not a measured result. See `projects/swiggy_sense_context.md`.)**
 - Modeled a tiered revenue case (Rs 746 cr to 2,385 cr) with 6 risk mitigations, projecting a 7.6x ROI at scale.
 
 ### Important
