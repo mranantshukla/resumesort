@@ -19,7 +19,7 @@ How interviewers use a resume: they pick a line, ask "how?", then "why?", then "
 | 3 | AI Velocity 3.94% / 5.21% / 0.91% | Absolute vs relative; benchmark meaning |
 | 4 | Year inconsistency (header "IV Year" vs table "3rd Year") | Looks careless; fix before applying |
 | 5 | Appetizer 8,000+ residents | "Built for" vs "used by" |
-| 6 | Decoding Customer Value "no churn label" | Great story if you can explain; weak if vague |
+| 6 | Decoding Customer Value "no churn label" | Dataset has no dates, so churn cannot be measured. Explain the limit honestly; never quote a churn rate or "days since last purchase" for this project. |
 | 7 | LCA "25% rise in engagement" | Undefined metric |
 | 8 | PORs numbers (8,000+, ₹5 lakh, 1,000+ volunteers) | Reach vs impact |
 | 9 | CGPA 7.405 | May be asked "why not higher?" |
@@ -105,7 +105,7 @@ This is your **best ownership story (JD #5, #6)**. Use it for "end to end," "aut
 
 | Attack | Answer skeleton |
 |---|---|
-| "No churn label: so how did you define churn?" | "Customers with no purchase for more than [k]× their own average inter-purchase gap, or > [N] days since last purchase. I checked sensitivity: churn rate at 60/90/120 days was [ ]." Strong answer for JD #4 (ambiguity). |
+| "No churn label: so how did you define churn?" | "The dataset is one row per customer with no dates, so churn can't be measured over time, and I didn't claim a churn rate. Loyalty was a behavioural composite (repeat purchases, full-price purchases, satisfaction). I compared two loyalty definitions on revenue and margin alignment and picked the one that fit better. Any churn figure would be a proxy, and I'd want timestamps to measure it." Strong answer for JD #4 (ambiguity), because it's honest about the limit. See [decoding_customer_value_context.md](../projects/decoding_customer_value_context.md). |
 | "What are the two loyalty frameworks?" | "[RFM segmentation] and [ ]. Validated by [stability over time / differing future behavior / business sense]." |
 | "What's a promo sunset plan?" | "Phasing out a promotion for segments that would buy anyway, to recover margin, while keeping it for price-sensitive segments; monitor retention as a guardrail." |
 | "Apply this to Zomato." | "Segment Zomato users by recency/frequency; target win-back offers only at users at risk, and hold out a control to measure true incremental orders." |

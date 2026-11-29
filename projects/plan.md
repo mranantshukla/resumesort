@@ -82,7 +82,7 @@ Priority order for prep time: Appetizer, Decoding Customer Value, Swiggy Sense, 
 
 ### Analyst-facing questions to prepare
 - Walk through the pipeline: data ingestion, cleaning, feature engineering, segmentation, dashboard. Where did most of the time go?
-- With no churn label, how did you define churn or disengagement? (Recency threshold, expected purchase cycle, or a proxy like no purchase in N times the average inter-purchase gap.)
+- With no churn label, how did you define churn or disengagement? **Correct answer (per repo docs):** the dataset is one row per customer, with no dates, so churn cannot be measured over time. Loyalty is a behavioural composite (repeat purchases, full-price purchases, satisfaction), not a survival model. Compare the two loyalty definitions (A and B) on revenue and margin alignment. Describe any churn figure as a proxy, never as a measured rate. See [decoding_customer_value_context.md](decoding_customer_value_context.md).
 - Why RFM vs clustering vs a rule-based loyalty framework? How did you compare the two frameworks?
 - How did you validate that the segments were meaningful? (Stability across time, differing behavior, business sense.)
 - Promo sunset plan: what does "sunset" mean? When do you stop a promotion and what happens to the customers who relied on it?
@@ -95,7 +95,7 @@ Priority order for prep time: Appetizer, Decoding Customer Value, Swiggy Sense, 
 - Prepare a 2-minute answer on the loyalty frameworks: definition, pros, cons, and which one you recommended and why.
 
 ### Stretch exercise
-Take any open e-commerce transaction dataset. Define churn three different ways. Show how the churn rate and the segment sizes change. This is a strong answer to "how do you handle ambiguity?"
+Take an open e-commerce dataset that **has timestamps** (a transaction log, not a one-row-per-customer snapshot). Define churn three different ways (recency threshold, multiple of the average purchase gap, fixed window). Show how the churn rate and the segment sizes change. This is a strong answer to "how do you handle ambiguity?" Note: this exercise needs dated data; the Decoding Customer Value dataset cannot support it.
 
 ---
 
