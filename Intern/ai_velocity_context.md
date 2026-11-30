@@ -31,6 +31,21 @@ Status: Resume wording is FIXED (user decision). This file is the source of trut
 
 - Verbal fix for the interview: the resume says "by 3.94%," but the defensible phrasing is "3.94 percentage points, from 40% to 43.94%." Say the percentage points first, and say the relative gain if asked.
 
+## 4a. CORRECTION from the user (latest account; supersedes section 3 row 3 and the DPO claims)
+
+- The team tested on **Zeta Eval**. That is where the 5.21% gain was measured.
+- The DPO stage came late in the internship. The plan was to curate **accepted and rejected** completions. The curated set was the next step, not finished within the two months.
+- Focus shifted to **deployment**: getting the model to work in the product, rather than preference training.
+- Accept/reject signal source: the product's accept/reject buttons on each response (same as basic ChatGPT-style feedback). Easy to collect once users are live; the team had not yet used it to train DPO.
+- Open (not needed for a product interview, but must not be overclaimed): whether any DPO training ran on preference pairs. Until confirmed, do NOT say DPO was trained on user feedback.
+- Note: "Zeta Web" (as spoken) vs "Zeta Eval" (on the resume). Zeta Eval is an evaluation benchmark. Confirm the exact name before using it.
+
+### Safe interview wording (true on the account given)
+"The team's evaluation was on Zeta Eval, where we measured the gain for the new edit-suggestion task. The preference stage was designed around accept and reject signals from the product's live users. The curated preference set was the next step; within my internship we focused on getting the model deployed."
+
+### What this changes on the resume (fixed text; verbal fix only)
+- "Fine-tuned across all 3 post-training stages" overstates the work if DPO did not train. Do not repeat "all 3 stages" as a fact in the interview. Say "the three-stage plan; I contributed to evaluation and the deployment work" unless the user confirms otherwise.
+
 ## 5. Product-analyst angle (what the JD wants)
 
 - Preference data came from live user feedback, so the offline benchmark was tied to real acceptance decisions. This is the strongest link to JD #2 and #3.
